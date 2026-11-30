@@ -6,7 +6,7 @@ public class Interactable : MonoBehaviour
     public UnityEvent onClick;
     public GameObject lmbIcon;
     public AudioClip clickSnd;
-    public string desc;
+    public Vector3 lmbIconOffset;
     private GameObject clickPrompt;
     protected bool hovering;
 
@@ -14,7 +14,7 @@ public class Interactable : MonoBehaviour
     {
         clickPrompt = Instantiate(lmbIcon);
         clickPrompt.transform.parent = transform;
-        clickPrompt.transform.localPosition = Vector3.zero;
+        clickPrompt.transform.localPosition = lmbIconOffset / 100f;
     }
     private void Update()
     {

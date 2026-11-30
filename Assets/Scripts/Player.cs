@@ -1,7 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 
-public class Player : MonoBehaviour
+public class PlayerScript : MonoBehaviour
 {
 
     public List<Item> inventory = new List<Item>();
