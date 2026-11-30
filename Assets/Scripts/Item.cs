@@ -7,6 +7,7 @@ public class Item : MonoBehaviour
     
     public string description;
     public UnityEvent onClick;
+    int count;
     private GameObject clickPrompt;
 
     public Player player;
