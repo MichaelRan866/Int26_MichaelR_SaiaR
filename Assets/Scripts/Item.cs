@@ -9,7 +9,7 @@ public class Item : MonoBehaviour
     public UnityEvent onClick;
     private GameObject clickPrompt;
 
-    public Player player;
+    public PlayerScript player;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

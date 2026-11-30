@@ -10,6 +10,7 @@ public class GameManager : MonoBehaviour
 
     private void Awake()
     {
+        menuOpen = false;
         actions.Enable();
         Click = actions.FindAction("Click");
         cam = GameObject.FindWithTag("MainCamera").GetComponent<Camera>();
