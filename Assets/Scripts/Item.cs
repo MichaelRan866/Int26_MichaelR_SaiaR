@@ -5,19 +5,18 @@ using UnityEngine.Events;
 public class Item : MonoBehaviour
 {
     
-    public string description;
+    public string desc;
     public UnityEvent onClick;
     int count;
     private GameObject clickPrompt;
 
     public Player player;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    
     void Start()
     {
         
     }
-
-    // Update is called once per frame
+    
     void Update()
     {
         onClick.Invoke();
