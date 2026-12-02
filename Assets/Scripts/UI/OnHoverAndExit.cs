@@ -8,13 +8,22 @@ public class OnHoverAndExit : MonoBehaviour, IPointerEnterHandler, IPointerExitH
 
     public UnityEvent onEnter;
     public UnityEvent onExit;
+    public bool hovering;
     public void OnPointerEnter(PointerEventData pointerEventData)
     {
         onEnter.Invoke();
+        hovering = true;
     }
 
     public void OnPointerExit(PointerEventData pointerEventData)
     {
         onExit.Invoke();
+        hovering = false;
+    }
+
+    private void OnDisable()
+    {
+        onExit.Invoke();
+        hovering = false;
     }
 }
