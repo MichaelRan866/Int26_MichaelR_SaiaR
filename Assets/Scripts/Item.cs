@@ -5,7 +5,6 @@ using UnityEngine.Events;
 public class Item : MonoBehaviour
 {
     
-    public string description;
     public UnityEvent onClick;
     private GameObject clickPrompt;
 
