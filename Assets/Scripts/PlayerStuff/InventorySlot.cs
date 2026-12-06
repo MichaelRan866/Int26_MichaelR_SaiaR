@@ -13,7 +13,9 @@ public class InventorySlot : MonoBehaviour
     public static PlayerController pc;
     
     //puzzles
-    public static SafePuzzle safe;
+    public static InventoryPuzzle safePuzzle;
+    public static InventoryPuzzle fileCabinetKey;
+    public static InventoryPuzzle therapyRoomKey;
 
     private void Start()
     {
@@ -32,22 +34,51 @@ public class InventorySlot : MonoBehaviour
             iconImg.color = Color.clear;
         }
         
-        onClick.Invoke();//invoke safe puzzle check
+        onClick.Invoke();//invoke safe puzzle check //invoke file cabinet key check
     }
     public void DisplayInfo()
     {
         InventoryDisplay.inst.DisplayItmInfo(itm);
     }
     
-    public void safePuzzle()
+    public void SafePuzzle()
     {
-        if (safe.puzzleIsOpen)
+        if (safePuzzle.puzzleCanvasIsOpen)
         {
             if (itm.CompareTag("TrianglePiece"))
             {
                 //pc.inventory.Remove(itm);
                 //refresh inventoryDisplay
-                safe.addTriangle();
+                safePuzzle.addPiece();
+                safePuzzle.checkCanOpenPuzzle();
+            }
+        }
+    }
+    
+    public void FileCabinetKey()
+    {
+        if (fileCabinetKey.puzzleCanvasIsOpen)
+        {
+            if (itm.CompareTag("FileCabinetKey"))
+            {
+                //pc.inventory.Remove(itm);
+                //refresh inventoryDisplay
+                fileCabinetKey.addPiece();
+                fileCabinetKey.checkCanOpenPuzzle();
+            }
+        }
+    }
+    
+    public void TherapyRoomKey()
+    {
+        if (therapyRoomKey.puzzleCanvasIsOpen)
+        {
+            if (itm.CompareTag("TherapyRoomKey"))
+            {
+                //pc.inventory.Remove(itm);
+                //refresh inventoryDisplay
+                therapyRoomKey.addPiece();
+                therapyRoomKey.checkCanOpenPuzzle();
             }
         }
     }
