@@ -47,7 +47,7 @@ public class InventorySlot : MonoBehaviour
         {
             if (itm.CompareTag("TrianglePiece"))
             {
-                //pc.inventory.Remove(itm);
+                PlayerController.inventory.Remove(itm);
                 //refresh inventoryDisplay
                 safePuzzle.addPiece();
                 safePuzzle.checkCanOpenPuzzle();
@@ -61,7 +61,7 @@ public class InventorySlot : MonoBehaviour
         {
             if (itm.CompareTag("FileCabinetKey"))
             {
-                //pc.inventory.Remove(itm);
+                PlayerController.inventory.Remove(itm);
                 //refresh inventoryDisplay
                 fileCabinetKey.addPiece();
                 fileCabinetKey.checkCanOpenPuzzle();
@@ -75,7 +75,7 @@ public class InventorySlot : MonoBehaviour
         {
             if (itm.CompareTag("TherapyRoomKey"))
             {
-                //pc.inventory.Remove(itm);
+                PlayerController.inventory.Remove(itm);
                 //refresh inventoryDisplay
                 therapyRoomKey.addPiece();
                 therapyRoomKey.checkCanOpenPuzzle();
