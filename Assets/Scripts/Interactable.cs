@@ -26,6 +26,7 @@ public class Interactable : MonoBehaviour
             {
                 if (clickSnd)
                     AudioSource.PlayClipAtPoint(clickSnd, GameManager.cam.transform.position);
+                Debug.Log("Clicked on " + gameObject.name);
                 onClick.Invoke();
             }
         }
