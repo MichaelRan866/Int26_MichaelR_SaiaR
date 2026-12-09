@@ -246,6 +246,587 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1 &379784390 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8153595373034073890, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+  m_PrefabInstance: {fileID: 6680904629271779961}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &379784392
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 379784390}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.048772223, y: 0.24456999, z: 0.32469982}
+  m_Center: {x: -0.000000027008355, y: -0.000000011175871, z: 0.16234994}
+--- !u!114 &379784393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 379784390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efc389a0969f03f4cabc49be0ebd7e3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Book
+  onClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 379784393}
+        m_TargetAssemblyTypeName: Book, Assembly-CSharp
+        m_MethodName: tryMoveBook
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  lmbIcon: {fileID: 2269215634883404911, guid: 69c053fc0bf82ba48ac1e454d0abfc8c, type: 3}
+  clickSnd: {fileID: 0}
+  lmbIconOffset: {x: 0, y: 0, z: 0}
+  x: 0
+  y: 0
+  lastMovedLeft: 0
+  moveBooks: {fileID: 1767698020}
+--- !u!1 &877451006 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2379258288593623946, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+  m_PrefabInstance: {fileID: 6680904629271779961}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &877451008
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 877451006}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.048772223, y: 0.24456999, z: 0.32469982}
+  m_Center: {x: 0.000000028871, y: -0.000000011175871, z: 0.16234994}
+--- !u!114 &877451009
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 877451006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efc389a0969f03f4cabc49be0ebd7e3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Book
+  onClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 877451009}
+        m_TargetAssemblyTypeName: Book, Assembly-CSharp
+        m_MethodName: tryMoveBook
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  lmbIcon: {fileID: 2269215634883404911, guid: 69c053fc0bf82ba48ac1e454d0abfc8c, type: 3}
+  clickSnd: {fileID: 0}
+  lmbIconOffset: {x: 0, y: 0, z: 0}
+  x: 0
+  y: 0
+  lastMovedLeft: 0
+  moveBooks: {fileID: 1767698020}
+--- !u!1 &1039787221 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3161447761098298394, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+  m_PrefabInstance: {fileID: 6680904629271779961}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1039787223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1039787221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efc389a0969f03f4cabc49be0ebd7e3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Book
+  onClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1039787223}
+        m_TargetAssemblyTypeName: Book, Assembly-CSharp
+        m_MethodName: tryMoveBook
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  lmbIcon: {fileID: 2269215634883404911, guid: 69c053fc0bf82ba48ac1e454d0abfc8c, type: 3}
+  clickSnd: {fileID: 0}
+  lmbIconOffset: {x: 0, y: 0, z: 0}
+  x: 0
+  y: 0
+  lastMovedLeft: 0
+  moveBooks: {fileID: 1767698020}
+--- !u!65 &1039787224
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1039787221}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.048772223, y: 0.24456999, z: 0.32469982}
+  m_Center: {x: -0.000000027008355, y: -0.000000011175871, z: 0.16234994}
+--- !u!1 &1149946255 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8215955293399639405, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+  m_PrefabInstance: {fileID: 6680904629271779961}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1149946257
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1149946255}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.048772223, y: 0.24456999, z: 0.32469982}
+  m_Center: {x: 0.000000028871, y: -0.000000011175871, z: 0.16234994}
+--- !u!114 &1149946258
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1149946255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efc389a0969f03f4cabc49be0ebd7e3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Book
+  onClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1149946258}
+        m_TargetAssemblyTypeName: Book, Assembly-CSharp
+        m_MethodName: tryMoveBook
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  lmbIcon: {fileID: 2269215634883404911, guid: 69c053fc0bf82ba48ac1e454d0abfc8c, type: 3}
+  clickSnd: {fileID: 0}
+  lmbIconOffset: {x: 0, y: 0, z: 0}
+  x: 0
+  y: 0
+  lastMovedLeft: 0
+  moveBooks: {fileID: 1767698020}
+--- !u!114 &1497672918 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8073916707839819599, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+  m_PrefabInstance: {fileID: 1499358322}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1001 &1499358322
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531199529106322674, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6754725603910951053, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+      propertyPath: m_Name
+      value: Canvas
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a2527b124e0f97349902a211a327aed8, type: 3}
+--- !u!1 &1767698018
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1767698019}
+  - component: {fileID: 1767698020}
+  m_Layer: 0
+  m_Name: MoveBooks
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1767698019
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1767698018}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.5, y: -0.5, z: -0.5, w: 0.5}
+  m_LocalPosition: {x: 1.91687, y: 2.25, z: 4.052}
+  m_LocalScale: {x: 5, y: 3, z: 2.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6680904629271779962}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1767698020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1767698018}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3e20146570a84c4e8f1e37646008fdc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveBooks
+  books:
+  - {fileID: 379784393}
+  - {fileID: 1773725979}
+  - {fileID: 877451009}
+  - {fileID: 6680904629271779964}
+  - {fileID: 1039787223}
+  - {fileID: 1890286431}
+  - {fileID: 1149946258}
+  - {fileID: 1792286183}
+--- !u!1 &1773725976 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5710458800697843731, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+  m_PrefabInstance: {fileID: 6680904629271779961}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1773725978
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1773725976}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.048772223, y: 0.24456999, z: 0.32469982}
+  m_Center: {x: 0.0000000027939677, y: -0.000000011175871, z: 0.16234994}
+--- !u!114 &1773725979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1773725976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efc389a0969f03f4cabc49be0ebd7e3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Book
+  onClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1773725979}
+        m_TargetAssemblyTypeName: Book, Assembly-CSharp
+        m_MethodName: tryMoveBook
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  lmbIcon: {fileID: 2269215634883404911, guid: 69c053fc0bf82ba48ac1e454d0abfc8c, type: 3}
+  clickSnd: {fileID: 0}
+  lmbIconOffset: {x: 0, y: 0, z: 0}
+  x: 0
+  y: 0
+  lastMovedLeft: 0
+  moveBooks: {fileID: 1767698020}
+--- !u!1 &1792286180 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1451372490104322610, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+  m_PrefabInstance: {fileID: 6680904629271779961}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1792286182
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1792286180}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.048772223, y: 0.24456999, z: 0.32469982}
+  m_Center: {x: -0.0000000121071935, y: -0.000000011175871, z: 0.16234994}
+--- !u!114 &1792286183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1792286180}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efc389a0969f03f4cabc49be0ebd7e3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Book
+  onClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1792286183}
+        m_TargetAssemblyTypeName: Book, Assembly-CSharp
+        m_MethodName: tryMoveBook
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  lmbIcon: {fileID: 2269215634883404911, guid: 69c053fc0bf82ba48ac1e454d0abfc8c, type: 3}
+  clickSnd: {fileID: 0}
+  lmbIconOffset: {x: 0, y: 0, z: 0}
+  x: 0
+  y: 0
+  lastMovedLeft: 0
+  moveBooks: {fileID: 1767698020}
+--- !u!1 &1890286428 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4006779757720913050, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+  m_PrefabInstance: {fileID: 6680904629271779961}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1890286430
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1890286428}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.048772223, y: 0.24456999, z: 0.32469982}
+  m_Center: {x: 0.0000000027939677, y: -0.000000011175871, z: 0.16234994}
+--- !u!114 &1890286431
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1890286428}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efc389a0969f03f4cabc49be0ebd7e3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Book
+  onClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1890286431}
+        m_TargetAssemblyTypeName: Book, Assembly-CSharp
+        m_MethodName: tryMoveBook
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  lmbIcon: {fileID: 2269215634883404911, guid: 69c053fc0bf82ba48ac1e454d0abfc8c, type: 3}
+  clickSnd: {fileID: 0}
+  lmbIconOffset: {x: 0, y: 0, z: 0}
+  x: 0
+  y: 0
+  lastMovedLeft: 0
+  moveBooks: {fileID: 1767698020}
 --- !u!1001 &1894143629
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -254,6 +835,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 601191385608395441, guid: e2fc108d0941dd64e9f9ba9875e88b96, type: 3}
+      propertyPath: logTxt
+      value: 
+      objectReference: {fileID: 1497672918}
     - target: {fileID: 2269344452711985257, guid: e2fc108d0941dd64e9f9ba9875e88b96, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.89061
@@ -448,9 +1033,41 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1357879868929642295, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4.052
+      objectReference: {fileID: 0}
+    - target: {fileID: 1451372490104322610, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_Name
+      value: book_8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1843089520950826381, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_Name
+      value: book_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2265204215888568456, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4.027
+      objectReference: {fileID: 0}
+    - target: {fileID: 2347614905546804896, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.027
+      objectReference: {fileID: 0}
+    - target: {fileID: 2379258288593623946, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_Name
+      value: book_3
+      objectReference: {fileID: 0}
     - target: {fileID: 2673687496385757691, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
       propertyPath: m_Name
       value: bare_room
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048658094196687152, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4.527
+      objectReference: {fileID: 0}
+    - target: {fileID: 3161447761098298394, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_Name
+      value: book_5
       objectReference: {fileID: 0}
     - target: {fileID: 3337457801861159745, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -492,6 +1109,30 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4006779757720913050, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_Name
+      value: book_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4382319480686911008, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.527
+      objectReference: {fileID: 0}
+    - target: {fileID: 4932691370455956137, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.527
+      objectReference: {fileID: 0}
+    - target: {fileID: 5710458800697843731, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_Name
+      value: book_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153595373034073890, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_Name
+      value: book_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8215955293399639405, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_Name
+      value: book_7
+      objectReference: {fileID: 0}
     - target: {fileID: 8232662397833971922, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
       propertyPath: m_LocalScale.y
       value: 2.7409098
@@ -508,12 +1149,136 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -1.7427
       objectReference: {fileID: 0}
+    - target: {fileID: 8741275099054948311, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4.527
+      objectReference: {fileID: 0}
+    - target: {fileID: 8821623022143583640, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.027
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 2695320488711976329, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
-    m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 3337457801861159745, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: 5
+      addedObject: {fileID: 1767698019}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1843089520950826381, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6680904629271779964}
+    - targetCorrespondingSourceObject: {fileID: 1843089520950826381, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6680904629271779966}
+    - targetCorrespondingSourceObject: {fileID: 3161447761098298394, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1039787224}
+    - targetCorrespondingSourceObject: {fileID: 3161447761098298394, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1039787223}
+    - targetCorrespondingSourceObject: {fileID: 8153595373034073890, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 379784393}
+    - targetCorrespondingSourceObject: {fileID: 8153595373034073890, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 379784392}
+    - targetCorrespondingSourceObject: {fileID: 8215955293399639405, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1149946258}
+    - targetCorrespondingSourceObject: {fileID: 8215955293399639405, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1149946257}
+    - targetCorrespondingSourceObject: {fileID: 1451372490104322610, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1792286183}
+    - targetCorrespondingSourceObject: {fileID: 1451372490104322610, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1792286182}
+    - targetCorrespondingSourceObject: {fileID: 4006779757720913050, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1890286431}
+    - targetCorrespondingSourceObject: {fileID: 4006779757720913050, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1890286430}
+    - targetCorrespondingSourceObject: {fileID: 2379258288593623946, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 877451009}
+    - targetCorrespondingSourceObject: {fileID: 2379258288593623946, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 877451008}
+    - targetCorrespondingSourceObject: {fileID: 5710458800697843731, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1773725979}
+    - targetCorrespondingSourceObject: {fileID: 5710458800697843731, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1773725978}
   m_SourcePrefab: {fileID: 100100000, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+--- !u!4 &6680904629271779962 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3337457801861159745, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+  m_PrefabInstance: {fileID: 6680904629271779961}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &6680904629271779963 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1843089520950826381, guid: 6b547d106176abf45a54e0acf355f0c5, type: 3}
+  m_PrefabInstance: {fileID: 6680904629271779961}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6680904629271779964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6680904629271779963}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efc389a0969f03f4cabc49be0ebd7e3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Book
+  onClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6680904629271779964}
+        m_TargetAssemblyTypeName: Book, Assembly-CSharp
+        m_MethodName: tryMoveBook
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  lmbIcon: {fileID: 2269215634883404911, guid: 69c053fc0bf82ba48ac1e454d0abfc8c, type: 3}
+  clickSnd: {fileID: 0}
+  lmbIconOffset: {x: 0, y: 0, z: 0}
+  x: 0
+  y: 0
+  lastMovedLeft: 0
+  moveBooks: {fileID: 1767698020}
+--- !u!65 &6680904629271779966
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6680904629271779963}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.048772223, y: 0.24456999, z: 0.32469982}
+  m_Center: {x: 0.000000010244548, y: -0.000000011175871, z: 0.16234994}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -521,4 +1286,5 @@ SceneRoots:
   - {fileID: 1894143629}
   - {fileID: 1935406975}
   - {fileID: 50263049}
+  - {fileID: 1499358322}
   - {fileID: 6680904629271779961}
