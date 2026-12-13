@@ -26,7 +26,7 @@ public class InventorySlot : MonoBehaviour
         iconImg.transform.localScale = Vector3.Lerp(iconImg.transform.localScale, Vector3.one * (hoverCheck.hovering ? defaultIconScale * 0.75f : defaultIconScale), 15f * Time.deltaTime);
         if (itm != null)
         {
-            iconImg.sprite = itm.invIcon;
+            iconImg.sprite = itm.icon;
             iconImg.color = Color.white;
         }
         else

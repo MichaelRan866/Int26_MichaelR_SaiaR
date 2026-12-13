@@ -3,16 +3,18 @@ using UnityEngine.InputSystem;
 
 public class CameraController : MonoBehaviour
 {
-    public Vector3 targetRotPivot;
+    public static Vector3 targetRotPivot;
     public float swayFactor;
     public float lerpSpeed;
     private Vector3 targetRot;
     private Vector2 pivot;
+    public static Transform cam;
 
     void Start()
     {
+        targetRotPivot = transform.eulerAngles;
         pivot = new Vector2(Screen.width, Screen.height) / 2f;
-
+        cam = transform;
         Cursor.lockState = CursorLockMode.Confined;
     }
 
