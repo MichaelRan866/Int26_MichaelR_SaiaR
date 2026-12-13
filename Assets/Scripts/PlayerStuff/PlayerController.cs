@@ -20,13 +20,28 @@ public class PlayerController : MonoBehaviour
         {
             inventory.Add(itm);
             itm.gameObject.SetActive(false);
-            pc.logTxt.text = $"Added {itm.name} to Inventory";
+            LogTxt($"Added {itm.name} to Inventory");
         }
         else
         {
-            pc.logTxt.text = "Inventory full";
+            LogTxt("Inventory full");
         }
+    }
+    public static void LogTxt(string txt)
+    {
+        pc.logTxt.text = txt;
         pc.logTxt.gameObject.SetActive(false);
         pc.logTxt.gameObject.SetActive(true);
+    }
+
+    public static int HasItem(string name)
+    {
+        int count = 0;
+        for (int i = 0; i < inventory.Count; i++)
+        {
+            if (inventory[i].name.Contains(name))
+                count++;
+        }
+        return count;
     }
 }
