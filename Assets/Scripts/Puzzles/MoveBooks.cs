@@ -20,6 +20,7 @@ public class MoveBooks : MonoBehaviour
                     books[bookInd].x = i;
                     books[bookInd].y = j;
                     bookInd++;
+                    
                 }
             }
         }
