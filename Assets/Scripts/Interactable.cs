@@ -4,17 +4,25 @@ using UnityEngine.Events;
 public class Interactable : MonoBehaviour
 {
     public UnityEvent onClick;
-    public GameObject lmbIcon;
+    [Tooltip("this is just a prefab to clone")] public GameObject lmbIcon;
     public AudioClip clickSnd;
     public Vector3 lmbIconOffset;
-    private GameObject clickPrompt;
+    public string clickPromptString = "[LMB]"; // what to make the click prompt say
+    [Tooltip("this is the actual object getting enabled n disabled")]
+    [SerializeField] private GameObject clickPrompt;
     protected bool hovering;
 
     private void Start()
     {
-        clickPrompt = Instantiate(lmbIcon);
-        clickPrompt.transform.parent = transform;
-        clickPrompt.transform.localPosition = lmbIconOffset / 100f;
+        if (clickPrompt == null)
+        {
+            clickPrompt = Instantiate(lmbIcon);
+            clickPrompt.transform.parent = transform;
+            clickPrompt.transform.localPosition = lmbIconOffset / 100f;
+            clickPrompt.transform.parent = transform.parent; // YOU MADE SOME OF THE INTERACTABLES UNEVEN IN SCALE WHICH FUCKS WITH TTHE SCALING FOR THE CHILDREN!!!!!
+        }
+
+        clickPrompt.GetComponentInChildren<TMPro.TextMeshProUGUI>().text = clickPromptString;
     }
     private void Update()
     {
@@ -22,7 +30,7 @@ public class Interactable : MonoBehaviour
 
         if (clickPrompt.activeInHierarchy)
         {
-            if (GameManager.Click.WasPerformedThisFrame())
+            if (GameManager.Click.WasPressedThisFrame())
             {
                 if (clickSnd)
                     AudioSource.PlayClipAtPoint(clickSnd, GameManager.cam.transform.position);
@@ -30,6 +38,11 @@ public class Interactable : MonoBehaviour
                 onClick.Invoke();
             }
         }
+    }
+    private void OnDisable()
+    {
+        hovering = false;
+        clickPrompt.SetActive(!GameManager.menuOpen && hovering);
     }
 
     private void OnMouseEnter()

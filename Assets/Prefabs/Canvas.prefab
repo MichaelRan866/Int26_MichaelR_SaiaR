@@ -71,7 +71,7 @@ GameObject:
   - component: {fileID: 3164879531196421052}
   - component: {fileID: 1919821562493081593}
   m_Layer: 5
-  m_Name: Button
+  m_Name: InventoryBtn
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
