@@ -6,6 +6,7 @@ public class PlayerController : MonoBehaviour
 {
     public static List<PlayerItem> inventory = new List<PlayerItem>();
     public TextMeshProUGUI logTxt;
+    public AudioClip addToInvSnd;
     public int maxInvSize;
     public static PlayerController pc;
 
@@ -21,6 +22,7 @@ public class PlayerController : MonoBehaviour
             inventory.Add(itm);
             itm.gameObject.SetActive(false);
             LogTxt($"Added {itm.name} to Inventory");
+            GameManager.PlaySnd(pc.addToInvSnd, 0.5f);
         }
         else
         {

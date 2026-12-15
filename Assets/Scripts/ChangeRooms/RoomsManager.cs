@@ -5,6 +5,7 @@ public class RoomsManager : MonoBehaviour
 {
     public static Transform curActiveRoom;
     public static RoomsManager instance;
+    public AudioClip activateCamSnd;
     public GameObject staticOverlay;
     public Volume transitionVol;
 
@@ -37,6 +38,7 @@ public class RoomsManager : MonoBehaviour
         CameraController.cam.rotation = Quaternion.Euler(45f, camPos.eulerAngles.y, 0f);
         CameraController.targetRotPivot = camPos.eulerAngles;
 
+        GameManager.PlaySnd(instance.activateCamSnd, 0.5f);
         instance.transitionVol.weight = 1f;
         staticOverlay.SetActive(false);
     }
